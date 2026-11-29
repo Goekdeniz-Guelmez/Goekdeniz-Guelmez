@@ -62,6 +62,8 @@ Acknowledged contributor across the core MLX stack: [`mlx`](https://github.com/m
 
 **[JOSIE](https://github.com/Goekdeniz-Guelmez/JOSIE)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — The local, real-time, full-duplex voice and chat assistant that listens, knows who's speaking, talks back with a natural voice, and takes real action in your Reminders, Calendar, Maps and Messages.
 
+**[JOSIE LLM Model Family](https://github.com/Goekdeniz-Guelmez/JOSIE-Model-Family)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — J.O.S.I.E. — Just One Super Intelligent Entity. Small, local, private, candid assistance with five selectable reasoning depths, agentic, and native tool calling, fine-tuned from the gabliterated base models on a Mac.
+
 **[MLX-LoRA-Studio](https://github.com/Goekdeniz-Guelmez/MLX-LoRA-Studio)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — A native Mac App for LLM fine-tuning on Apple Silicon — fully on-device, fully open source.
 
 **[MLX-LM-LoRA](https://github.com/Goekdeniz-Guelmez/mlx-lm-lora)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — LoRA / QLoRA / full fine-tuning on Apple Silicon. 12+ training methods, DPO / GRPO / ORPO / PPO, Muon optimizer, WandB. The go-to fine-tuning toolkit for M-series.
