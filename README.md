@@ -72,62 +72,27 @@ Acknowledged contributor across the core MLX stack: [`mlx`](https://github.com/m
 
 **[MLX-VLM](https://github.com/Blaizzy/mlx-vlm)** *(main trainer maintainer)* ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — Vision-language model training on MLX. Fully rewrote the training backend, added ORPO support.
 
-**[MLX-Embeddings-LoRA](https://github.com/Goekdeniz-Guelmez/mlx-embeddings-lora)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — Fine-tune embedding models for retrieval and semantic tasks on Apple Silicon.
+**[MLX-Embeddings-LoRA](https://github.com/Goekdeniz-Guelmez/mlx-embeddings-lora)** ![low_activity](https://img.shields.io/badge/●_low_activity-6e7681?style=flat) — Fine-tune embedding models for retrieval and semantic tasks on Apple Silicon.
 
-**[MLX-Benchmark](https://github.com/Goekdeniz-Guelmez/MLX-Benchmark)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — First CLI benchmark measuring LLM understanding of the MLX ecosystem and its APIs.
-
-**[Moshi-FineTune-MLX](https://github.com/Goekdeniz-Guelmez/moshi-finetune-mlx)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — LoRA and full fine-tuning for Moshi speech-to-speech models on Apple Silicon.
-
-**[Local NotebookLM](https://github.com/Goekdeniz-Guelmez/Local-NotebookLM)** ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — Fully local, PDF-grounded audio generation (up to 6 speakers). No API keys, no cloud. Companion [native app](https://github.com/Goekdeniz-Guelmez/Local-Notebook-LM-App) included.
-
-**[MLX-LM-LENS](https://github.com/Goekdeniz-Guelmez/mlx-lm-lens)** ![maintained](https://img.shields.io/badge/●-d29922?style=flat) — Interpretability and abliteration tooling for MLX language models.
-
-**[MLX-KAN](https://github.com/Goekdeniz-Guelmez/mlx-kan)** ![low_activity](https://img.shields.io/badge/●-6e7681?style=flat) — Kolmogorov-Arnold Networks, natively in MLX.
+**[Local NotebookLM](https://github.com/Goekdeniz-Guelmez/Local-NotebookLM)** ![low_activity](https://img.shields.io/badge/●_low_activity-6e7681?style=flat) — Fully local, PDF-grounded audio generation (up to 6 speakers). No API keys, no cloud. Companion [native app](https://github.com/Goekdeniz-Guelmez/Local-Notebook-LM-App) included.
 
 **[Gabliteration](https://github.com/Goekdeniz-Guelmez/gabliteration)** ![low_activity](https://img.shields.io/badge/●-6e7681?style=flat) — Companion repo to [arXiv:2412.06527](https://arxiv.org/abs/2412.06527). Remove refusal directions from any HF Transformers model.
 
-## JOSIE - Just One Super Intelligent Entity
-
-<table>
-<tr>
-<td width="72%" valign="top">
-
-JOSIE is my family of open-weight reasoning language models focused on reasoning, honesty, and efficient local AI. The project combines research, production-ready training infrastructure, developer tooling, and applications into a single ecosystem.
-
-The entire **JOSIE-1/1.1/2** model family was trained and post-trained on **Apple Silicon using MLX** through **MLX-LM-LoRA**, demonstrating that modern LLM training—including SFT, DPO, ORPO, and GRPO—can be performed efficiently on consumer Apple hardware. JOSIE serves as a real-world production validation of **MLX-LM-LoRA**, with every public model released through this pipeline.
-
-The ecosystem currently includes open-weight language models, research papers, Apple Silicon training tooling, local AI applications, and future multimodal systems.
-
-</td>
-
-<td width="28%" align="center" valign="middle">
-
-<img src="1_1_base_orange_no_frame_no_corners.png" width="240" alt="JOSIE Logo">
-
-</td>
-</tr>
-</table>
-
-<p align="center">
+# JOSIE app page
+<a href="https://goekdeniz-guelmez.github.io/JOSIE">
+<img src="https://img.shields.io/badge/📱_App-JOSIE-111111?style=for-the-badge">
+</a>
 
 <a href="https://goekdeniz-guelmez.github.io/JOSIE-Model-Family/">
 <img src="https://img.shields.io/badge/🌐_Website-JOSIE-111111?style=for-the-badge">
 </a>
 
-<a href="https://huggingface.co/josie-labs">
-<img src="https://img.shields.io/badge/🤗_Hugging_Face-josie--labs-FFD21E?style=for-the-badge">
+<a href="https://huggingface.co/collections/josie-labs/josie-3-oss">
+<img src="https://img.shields.io/badge/📦_Model_Collection-JOSIE--3_OSS-FFD21E?style=for-the-badge">
 </a>
 
-<a href="https://huggingface.co/collections/Goekdeniz-Guelmez/josie-2">
-<img src="https://img.shields.io/badge/📦_Model_Collection-JOSIE--2-FFD21E?style=for-the-badge">
-</a>
-
-<a href="https://huggingface.co/blog/Goekdeniz-Guelmez/josie-2">
-<img src="https://img.shields.io/badge/📝_Launch_Blog-Hugging_Face-ff6f00?style=for-the-badge">
-</a>
-
-<a href="https://medium.com/@goekdeniz-guelmez/what-i-learned-building-josie-2-reasoning-honesty-quantization-and-small-models-f31c7669176f">
-<img src="https://img.shields.io/badge/📖_Behind_JOSIE--2-Medium-12100E?style=for-the-badge&logo=medium&logoColor=white">
+<a href="https://goekdeniz-guelmez.github.io/Omoikane">
+<img src="https://img.shields.io/badge/🧠_Website-Omoikane-6A0DAD?style=for-the-badge">
 </a>
 
 </p>
