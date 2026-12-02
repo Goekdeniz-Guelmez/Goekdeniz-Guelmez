@@ -73,9 +73,9 @@ Acknowledged contributor across the core MLX stack: [`mlx`](https://github.com/m
 
 **[MLX-VLM](https://github.com/Blaizzy/mlx-vlm)** *(main trainer maintainer)* ![actively maintained](https://img.shields.io/badge/●-2ea043?style=flat) — Vision-language model training on MLX. Fully rewrote the training backend, added ORPO support.
 
-**[MLX-Embeddings-LoRA](https://github.com/Goekdeniz-Guelmez/mlx-embeddings-lora)** ![low_activity](https://img.shields.io/badge/●_low_activity-6e7681?style=flat) — Fine-tune embedding models for retrieval and semantic tasks on Apple Silicon.
+**[MLX-Embeddings-LoRA](https://github.com/Goekdeniz-Guelmez/mlx-embeddings-lora)** !![low_activity](https://img.shields.io/badge/●-6e7681?style=flat) — Fine-tune embedding models for retrieval and semantic tasks on Apple Silicon.
 
-**[Local NotebookLM](https://github.com/Goekdeniz-Guelmez/Local-NotebookLM)** ![low_activity](https://img.shields.io/badge/●_low_activity-6e7681?style=flat) — Fully local, PDF-grounded audio generation (up to 6 speakers). No API keys, no cloud. Companion [native app](https://github.com/Goekdeniz-Guelmez/Local-Notebook-LM-App) included.
+**[Local NotebookLM](https://github.com/Goekdeniz-Guelmez/Local-NotebookLM)** ![low_activity](https://img.shields.io/badge/●-6e7681?style=flat) — Fully local, PDF-grounded audio generation (up to 6 speakers). No API keys, no cloud. Companion [native app](https://github.com/Goekdeniz-Guelmez/Local-Notebook-LM-App) included.
 
 **[Gabliteration](https://github.com/Goekdeniz-Guelmez/gabliteration)** ![low_activity](https://img.shields.io/badge/●-6e7681?style=flat) — Companion repo to [arXiv:2412.06527](https://arxiv.org/abs/2412.06527). Remove refusal directions from any HF Transformers model.
 
