@@ -79,7 +79,6 @@ Acknowledged contributor across the core MLX stack: [`mlx`](https://github.com/m
 
 **[Gabliteration](https://github.com/Goekdeniz-Guelmez/gabliteration)** ![low_activity](https://img.shields.io/badge/●-6e7681?style=flat) — Companion repo to [arXiv:2412.06527](https://arxiv.org/abs/2412.06527). Remove refusal directions from any HF Transformers model.
 
-# JOSIE app page
 <a href="https://goekdeniz-guelmez.github.io/JOSIE">
 <img src="https://img.shields.io/badge/📱_App-JOSIE-111111?style=for-the-badge">
 </a>
